@@ -1,0 +1,20 @@
+window.CHRISTMAS_LETTER = [
+  "Merry Christmas, Aarohi! ❤️",
+  "I don't know if I've ever properly thanked you for everything you've done for me, but today I really want to! 🤗",
+  "Honestly, you're the best person I've ever had in my life. You're one of the best people I've ever had the pleasure of meeting. You've been so consistent with me for years, and I just can't express how much that means to me. You're like a little fairy to me, a little angel everyone wishes to have in their life. You're that angel. 🌷",
+  "You've always stayed by my side, always understood me, consoled me, comforted me, and been there for me on the days when I needed someone the most. And I can never truly thank you enough for that. 🪻",
+  "All the efforts you've made and everything you've done for me genuinely mean the world to me. 🥹",
+  "You've given me countless reasons to be happy, always supported me, and always wished the best for me. I might not have appreciated it enough sometimes, but I genuinely want you to know that all of it means A LOT to me. 🫶🏻",
+  "I'm really sorry if I've ever unintentionally hurt you. I genuinely never mean to, especially not someone like you. 💌",
+  "You've done so much for me that I never even imagined or expected. You've stayed with me through times and in ways I never thought anyone would. ♾️",
+  "I've always been the kind of person who keeps his life very private, but you've earned such a special place in my life. You've always been my comfort place. You've made me feel so safe and secure that I can share, tell, and yap about absolutely everything with you without ever having to worry about being judged. 😭",
+  "Thank you so, so much, dear, for every single thing you've done for me. I admire and cherish all of it so much that I could never properly put it all into words. 🌸",
+  "Whether it was the gifts you made for my birthday, the little surprises you planned whenever I was feeling down, or just all the little things you do, I genuinely cherish every bit of it. 🤞🏻",
+  "I love talking to you, even when we have absolutely nothing to talk about. You always make my day better just by being a part of it. You're such an angel, and I'll always thank God for bringing someone like you into my life. 😊",
+  "The way you make me laugh, your humour, your nature, your presence, everything about you is just divine. ✨️",
+  "I hope this Christmas brings you happiness, peace, success, and everything you've ever wished for. 🎄",
+  "Thank you for always being there, for trusting me, for making me feel valued, and for making me feel safe enough to be myself around you. 👻",
+  "Merry Christmas once again, Bittu. 🤭 You mean so much to me. Please take care of yourself. ❤️",
+  "And just so you know, I'm always and always here for you, no matter what. I know you know that I mean every word I say and that I stand by them. I truly promise that I'll never let you down, and I'll always try my best to be someone you can count on. ☃️",
+  "I'm always here to support you, cheer for you, and admire you. 🍁"
+];
