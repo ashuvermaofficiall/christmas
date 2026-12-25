@@ -1,9 +1,1 @@
-{
-  "cleanUrls": true,
-  "rewrites": [
-    {
-      "source": "/",
-      "destination": "/A_Christmas_midnight_surprise_fixed (1).html"
-    }
-  ]
-}
+﻿{`n  "cleanUrls": true`n}`n
